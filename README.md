@@ -52,6 +52,10 @@ O app usa Bluetooth para falar com o adaptador. Em Android 12 ou mais novo pede 
 - Apagar códigos de falha também reinicia os monitores de emissões. Só faça depois de resolver o problema.
 - Use por sua conta e risco. O projeto não tem relação com a Toyota nem com nenhum fabricante de adaptadores.
 
+## Screenshot
+<img width="720" height="1600" alt="image" src="https://github.com/user-attachments/assets/c6281cb2-d468-4f9e-9ad3-b98215865aa5" />
+
+
 ## Licença
 
 Veja o arquivo `LICENSE`.
